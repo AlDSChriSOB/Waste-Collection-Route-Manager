@@ -2,6 +2,10 @@
 
 A workplace application for a municipal collection supervisor: review real bin-fill observations, prioritise collection, calculate feasible route orders, assign a reviewed run, record collected and missed stops, and export manifests and audited outcomes.
 
+![Collection operations workspace](evidence/desktop.png)
+
+[Verified deployment run](https://github.com/AlDSChriSOB/Waste-Collection-Route-Manager/actions/runs/46809353462): 10 PostgreSQL tests, desktop/mobile browser workflow, manifests/audit downloads and restart persistence passed. `VERIFICATION.json` identifies the tested application commit.
+
 ## Run
 
 ```bash

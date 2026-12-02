@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "real_bins": 33,
+  "real_daily_readings": 30657,
+  "authentication": true,
+  "forecast_check": {
+    "rows": 960,
+    "median7_mae": 2.5125,
+    "last_reading_mae": 2.425,
+    "unit": "publisher fullness scale (0\u201310)",
+    "note": "Forward-only check on consecutive daily observations during the last 30 days. Emptying/compaction events are unlabelled; forecasts support review and do not override observed threshold flags."
+  },
+  "persistence_after_restart": false
+}

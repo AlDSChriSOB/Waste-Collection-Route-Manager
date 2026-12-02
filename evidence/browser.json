@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "real_bin_history": true,
+  "road_matrix_route": true,
+  "capacity_review": true,
+  "assigned_collection_workflow": true,
+  "collected_and_missed_outcomes": true,
+  "audited_exports": true,
+  "desktop_and_mobile": true,
+  "browser_errors": []
+}
